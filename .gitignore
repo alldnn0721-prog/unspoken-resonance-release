@@ -1,0 +1,6 @@
+*.exe
+*.pck
+*.zip
+*.log
+.DS_Store
+Thumbs.db

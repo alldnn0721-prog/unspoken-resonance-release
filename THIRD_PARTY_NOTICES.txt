@@ -1,0 +1,51 @@
+《默契共鸣（Unspoken Resonance）》第三方素材、字体与引擎署名声明
+====================================================================
+
+本游戏随编译后的可执行程序合法使用以下第三方开源引擎、字体与像素美术资源，特此列出作者、来源与协议信息：
+
+1. 游戏引擎
+   - Godot Engine 4.7.2
+   - 协议：MIT License
+   - 来源：https://godotengine.org
+
+2. 像素中文字体
+   - Fusion Pixel Font（fusion-pixel-12px-proportional-zh_hans）
+   - 作者：TakWolf
+   - 协议：SIL Open Font License 1.1 (OFL-1.1)
+   - 来源：https://github.com/TakWolf/fusion-pixel-font
+
+3. 背景像素画（CC-BY-3.0，需署名）
+   - Forest Hills Pixel Background
+   - 作者：Luis Zuno (@ansimuz)
+   - 协议：Creative Commons Attribution 3.0 (CC-BY-3.0)
+   - 协议全文：https://creativecommons.org/licenses/by/3.0/
+
+4. 符文与交流抽象图标（CC-BY-4.0 / CC-BY-3.0，需署名）
+   - Shikashi's Fantasy Icons Pack
+   - 作者：Matt Firth (shikashipx) 及 game-icons.net 原图标设计者
+   - 协议：CC BY 4.0（原始设计参考 CC BY 3.0）
+   - 来源：https://shikashipx.itch.io/shikashis-fantasy-icons-pack
+   - 协议全文：https://creativecommons.org/licenses/by/4.0/
+
+5. UI 像素边框素材
+   - UI Pack - Pixel Adventure (2.0)
+   - 作者：Kenney (www.kenney.nl)
+   - 协议：Creative Commons Zero 1.0 (CC0)
+   - 来源：https://kenney.nl/assets/ui-pack-pixel-adventure
+
+6. 角色与 Boss 像素动画
+   - Wizard Pack / Evil Wizard 3 / Monsters Creatures Fantasy (Skeleton, Mushroom)
+   - 作者：LuizMelo
+   - 协议：Creative Commons Zero 1.0 (CC0)
+   - 来源：https://luizmelo.itch.io/monsters-creatures-fantasy
+
+7. 法术与魔法阵像素特效
+   - Free Pixel Spell Effects / Free Pixel Magic Circles
+     作者：Mira Forge (https://miraforge.itch.io)
+     协议：允许随个人或商业游戏项目打包发布，禁止以原始素材库形式二次分发。
+   - Pixel Spell and Magic FX
+     作者：reodesuxz (Copyright (c) 2026 reodesuxz)
+     协议：允许用于个人与商业游戏项目，禁止作为独立素材包再分发或用于模型训练。
+   - Magic Spells VFX Lite
+     作者：Willosuna
+     协议：允许用于个人与商业游戏项目，禁止以独立素材包形式再分发。
